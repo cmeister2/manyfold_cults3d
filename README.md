@@ -48,7 +48,7 @@ Tests use the development image by default. CI runs the source and packaged plug
 MANYFOLD_TEST_IMAGE=manyfold3d/manyfold-solo:0.146.0 bin/test
 ```
 
-Tests use disposable containers and mocked API responses. Release tooling tests require Node 24.15 or newer:
+Tests use disposable containers and mocked API responses. Release tooling tests require Node 26.13 or newer:
 
 ```sh
 npm ci --ignore-scripts
